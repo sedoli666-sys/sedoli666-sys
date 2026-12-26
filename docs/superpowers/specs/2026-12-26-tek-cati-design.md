@@ -58,3 +58,11 @@ Gerçek EİDS, operatör, SMS, kart, sunucu ve harita bağlantısı. Hepsi canla
 - Kefalet, alt kira izni, ihtar, fesih ve tahliye taahhüdü kâğıtta elle imzalanır.
 - SMS kaydı delildir, güvenli elektronik imza değildir. İnkâra karşı güçlü yol: e-Devlet onayı ya da e-imza/mobil imza.
 - Gerçek üründe gerekir: SMS sağlayıcı, sunucuda değişmez kayıt (belge özeti ve zaman damgası), KVKK metni, avukat onayı. Prototipte SMS gitmez.
+
+### Mobil imza (güncelleme)
+
+- İmzada iki yol: mobil imza (elle atılan imzaya eşdeğer) ya da parmak imzası + SMS kodu (delil).
+- Alt kira izni, ihtar, fesih, tahliye taahhüdü yalnızca mobil imzayla uygulamada imzalanır. Kefalet kâğıtta kalır (5070 m. 5, TBK m. 583).
+- Eş adı boşsa eş imzası istenmez.
+- e-Devlet kira sözleşmesine özel uygulamadan bağlanma yolu bulunamadı; konut sözleşmesinde e-Devlet sayfasına bağlantı verilir.
+- Turkcell uygulama sağlayıcı entegrasyonu ücretsiz (başvuru formu, imza sirküleri, taahhütname ister). Vodafone ve Türk Telekom ayrıca görüşülecek. Kullanıcı aylık ücret öder (Türk Telekom 59,30 TL).
