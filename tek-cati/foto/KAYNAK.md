@@ -38,3 +38,8 @@ Temsilidir, örnek ilanlardaki evler değildir.
 - depo2.jpg: photo-1586528116311-ad8dd3c8310d
 - magaza1.jpg: photo-1528698827591-e19ccd7bc23d
 - magaza2.jpg: photo-1441986300917-64674bd600d8
+- oda1.jpg: photo-1617325247661-675ab4b64ae2
+- oda2.jpg: photo-1595526114035-0d45ed16cfbf
+- oda3.jpg: photo-1586105251261-72a756497a11
+- oda4.jpg: photo-1555854877-bab0e564b8d5
+- stud.jpg: photo-1513694203232-719a280e022f

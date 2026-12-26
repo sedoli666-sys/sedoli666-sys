@@ -39,3 +39,11 @@ Gerçek EİDS, operatör, SMS, kart, sunucu ve harita bağlantısı. Hepsi canla
 - Üyelik: bireysel üye (ev arayan, kiracı) Google, Apple veya telefonla girer, ilan veremez. İlanı yalnızca mal sahibi, eşi ya da 1. ve 2. derece kan hısımı ile malikin e-Devlet'ten yetkilendirdiği yetki belgeli emlakçı verir (EİDS). Bu iki hesap telefon ve EİDS ile doğrulanır; bireysel hesap sonradan doğrulanıp yükseltilebilir. Ayrı "inşaat firması" türü yoktur, evi kendisininse mal sahibidir.
 - Kapsam kesinleşti. Var: apartman dairesi ve rezidans, müstakil ev, sıra/ikiz ev, dubleks, tripleks, paylaşımlı evde oda, öğrenci/yaşlı/şirket çalışanına uygun evler, orta dönem (4-11 ay) eşyalı kiralama. Yok (filtrede de ilanda da): iş yeri, arsa/tarla, günlük ve tatil kiralaması.
 - Kullanıcı kararı (önceki maddeyi değiştirir): ofis, mağaza ve depo da var ama ana sayfada gösterilmez; yalnızca arama sayfasındaki "İş yeri" seçeneğiyle açılır, kendi filtreleri vardır. Arsa/tarla, günlük ve tatil kiralaması yine yok.
+
+## Üçüncü tur: Tuttum
+
+- Ad "Tuttum" oldu ("ev tuttum"). "Kiraz" aynı alanda kullanıldığı için elendi. Klasör ve kayıt anahtarı (`tek-cati`) eski kayıtlar bozulmasın diye aynı kaldı. Marka tescili ve alan adı ayrıca kontrol edilmeli.
+- Renkler: erik moru, ahududu, safran, turkuaz. Yazı: Gabarito başlık, Figtree metin. Ana sayfada odadan villaya büyüyen, açılan kapılar.
+- Ev / Oda / İş yeri seçimi yalnızca ana sayfadaki aramanın başında yapılır, ilan listesinde gösterilmez. İş yeri ilanları ana sayfada görünmez.
+- Kiralık oda ayrı bir tür ve filtredir. "Evde kim yaşıyor" filtresi, oda kira sözleşmesi ve "Odanı kiraya ver" akışı eklendi.
+- Kiracı yalnızca oturduğu evin odasını, ev sahibinin yazılı onayıyla (TBK m. 322) ilana koyar. Ev sahibinin EİDS doğrulamasıyla işleyen bu yol, yayına çıkmadan Ticaret Bakanlığı ve bir avukatla teyit edilmeli.
