@@ -3,7 +3,7 @@ const ILAN_UCRETI=199, FATURA_LIMITI=6500; // örnek ücret; Türk Telekom'un ya
 const AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
 const donemAd=k=>AY[+k.slice(5)-1]+' '+k.slice(0,4);
 const ARTIS={oran:ORANLAR.at(-1)[1],ay:ORANLAR.at(-1)[0],donem:donemAd(ORANLAR.at(-1)[0])};
-const KAPAK={Daire:'bina1',Rezidans:'kule',Villa:'villa1','Müstakil ev':'ev1','Yazlık':'yazlik','Bungalov':'bungalov','Dağ evi':'bungalov','Loft daire':'salon4','Çiftlik evi':'ev4','Köy evi':'ev3'};
+const KAPAK={'Sıra ev':'siraev','İkiz ev':'siraev',Dubleks:'dubleks',Tripleks:'tripleks',[ODA_TIP]:'yatak1',Daire:'bina1',Rezidans:'kule',Villa:'villa1','Müstakil ev':'ev1','Yazlık':'yazlik','Bungalov':'bungalov','Dağ evi':'bungalov','Loft daire':'salon4','Çiftlik evi':'ev4','Köy evi':'ev3'};
 const HAVUZ=['salon1','mutfak1','yatak1','banyo','salon2','mutfak2','yatak2','salon3'];
 // ortak özellik takımları
 const T={
@@ -13,7 +13,7 @@ const T={
 };
 const ESYA={dekor:['Beyaz eşya'],mutfakOz:['Buzdolabı','Fırın','Set üstü ocak'],banyoOz:['Çamaşır makinesi'],altyapi:['Wi-Fi']};
 const birles=(...a)=>{const r={};for(const k in OZ)r[k]=[...new Set(a.flatMap(x=>x?.[k]||[]))];return r};
-const BOS_ILAN={tip:'Daire',net:0,acik:0,arazi:0,banyo:1,yas:5,katK:'Ara kat',isitma:ISITMA[0],enerji:'C',balkon:'Var',asansor:'Yok',otopark:'Yok',mutfak:'Kapalı',site:'Hayır',kullanim:'Boş',medya:[],gun:0};
+const BOS_ILAN={tip:'Daire',net:0,acik:0,arazi:0,banyo:1,yas:5,katK:'Ara kat',isitma:ISITMA[0],enerji:'C',balkon:'Var',asansor:'Yok',otopark:'Yok',mutfak:'Kapalı',site:'Hayır',kullanim:'Boş',sure:SURE[0],medya:[],gun:0};
 // il, ilçe, mahalle, tip, oda, brüt, net, kat, katlar, yaş, kira, aidat, depozito (kira), kim, ad, foto, takım, ek
 const HAM=[
 ['Muğla','Bodrum','Yalıkavak','Villa','4+1',280,240,1,2,4,185000,6500,2,'emlak','Ege Konakları','villa1','bahce',{x:{sosyal:['Açık havuz'],manzara:['Deniz','Havuz'],ulasim:['Denize yakın']},esya:1,evcil:1,banyo:4,acik:320,arazi:650,otopark:'Kapalı otopark',isitma:'Isı pompası',enerji:'A',medya:['Videolu','360 tur']},'Beyaz cepheli, geniş camlarıyla denize açılan villa. Havuz ve teras yalnızca bu eve ait. Yıllık kiralanır.'],
@@ -40,9 +40,16 @@ const HAM=[
 ['Adana','Çukurova','Güzelyalı','Daire','3+1',135,115,3,8,14,27000,1300,2,'sahip','Hülya Ş.','salon1','sehir',{x:{dekor:['Klima'],cephe:['Kuzey','Güney'],cevre:['Park']},evcil:1,asansor:'Var'},'Kuzey güney cepheli, yazın serin. Üç odada klima var.'],
 ['İzmir','Çeşme','Alaçatı','Villa','3+1',190,165,1,2,3,135000,4000,2,'emlak','Ege Konakları','villa3','bahce',{x:{sosyal:['Açık havuz'],manzara:['Havuz']},esya:1,banyo:3,acik:210,arazi:400,isitma:'Isı pompası',otopark:'Açık otopark',medya:['Videolu']},'Beyaz badanalı, havuzlu ve avlulu ev. Çarşıya yürüyerek on dakika.'],
 ['Kocaeli','Kartepe','Maşukiye','Çiftlik evi','4+1',210,180,1,2,18,58000,0,2,'sahip','Yusuf E.','ev4','bahce',{x:{manzara:['Doğa'],bina:['Şömine','Jeneratör']},evcil:1,banyo:2,acik:600,arazi:3200,isitma:'Kat kaloriferi',otopark:'Açık otopark'},'Üç dönüm arazide, meyve bahçeli çiftlik evi. Hayvan beslemeye uygun ahır var.'],
+['İstanbul','Beşiktaş','Türkali','Paylaşımlı evde oda','3+1',16,14,3,5,30,24000,900,1,'sahip','Gülay N.','yatak1','sehir',{x:{kime:['Öğrenci','Şirket çalışanı'],paylasim:['Kendine ait oda','Ortak banyo','Ortak mutfak','Ortak salon','Faturalar dahil'],ulasim:['İskele'],cevre:['Üniversite']},esya:1,sure:SURE[1]},'Üç kişilik evde kendine ait, eşyalı oda. Mutfak, salon ve banyo ortak. Faturalar kiraya dahil.'],
+['İzmir','Buca','Adatepe','Paylaşımlı evde oda','4+1',14,12,2,4,12,11500,500,1,'emlak','Buca Öğrenci Evleri','yatak2','sehir',{x:{kime:['Öğrenci'],paylasim:['Kendine ait oda','Özel banyo','Ortak mutfak','Ortak salon'],ulasim:['Metro'],cevre:['Üniversite']},esya:1},'Kampüse on dakika. Kendi banyosu olan oda, çalışma masası ve hızlı internet var.'],
+['İstanbul','Çekmeköy','Ömerli','Sıra ev','4+1',210,180,1,3,9,74000,3200,2,'emlak','Kule Gayrimenkul','siraev','bahce',{x:{kime:['Aile'],bina:['Güvenlik'],sosyal:['Çocuk parkı']},evcil:1,banyo:3,acik:70,arazi:120,site:'Evet',otopark:'Kapalı otopark'},'Site içinde üç katlı sıra ev. Kendi garajı ve arka bahçesi var.'],
+['Ankara','Yenimahalle','Batıkent','Dubleks','4+1',190,165,5,6,15,42000,2100,1,'sahip','Tolga B.','dubleks','sehir',{x:{kime:['Aile'],ulasim:['Metro'],dekor:['Teras']},evcil:1,banyo:2,asansor:'Var',katK:'Çatı katı'},'İki katlı çatı dubleksi. Alt katta salon ve mutfak, üst katta odalar ve teras.'],
+['Mersin','Yenişehir','Çiftlikköy','Tripleks','5+1',290,250,1,3,5,62000,2500,2,'emlak','Akdeniz Yaşam','tripleks','bahce',{x:{kime:['Aile'],cevre:['Üniversite']},banyo:4,acik:110,arazi:220,otopark:'Açık otopark',mutfak:'Açık (Amerikan)',isitma:'Klima'},'Üç katlı, geniş yemek alanlı aile evi. Bahçeye salondan çıkılır.'],
+['İzmir','Narlıdere','Sahilevleri','Daire','2+1',98,84,1,5,4,52000,4200,1,'sahip','Nermin P.','salon5','sehir',{x:{kime:['Yaşlı','Engelli'],sosyal:['Engelliye uygun'],bina:['Güvenlik','Kapıcı'],cevre:['Hastane','Park'],ulasim:['Denize yakın']},evcil:1,asansor:'Var',site:'Evet'},'Basamaksız giriş, geniş kapılar ve tutunma barlı banyo. Hastane ve sahil yolu yakın.'],
+['İstanbul','Ataşehir','Barbaros','Daire','1+1',75,62,11,22,3,69000,5200,1,'emlak','Batı Yaka Emlak','salon6','luks',{x:{kime:['Şirket çalışanı'],ulasim:['Metro']},esya:1,site:'Evet',mutfak:'Açık (Amerikan)',sure:SURE[1]},'Finans merkezine yakın, valizinle taşınabileceğin eşyalı daire. Şirket adına da kiralanır.'],
 ];
-const ILANLAR=HAM.map((r,i)=>{const [il,ilce,mah,tip,oda,m2,net,kat,katlar,yas,kira,aidat,dk,kim,ad,kapak,tk,ek,metin]=r,{x,esya,evcil,yeni,...ust}=ek,tekEv=['Villa','Müstakil ev','Yazlık','Bungalov','Köy evi','Dağ evi','Köşk','Çiftlik evi'].includes(tip);
-  return tamamla({id:i+1,il,ilce,mah,tip,oda,m2,net,kat,katlar,yas,kira,aidat,depo:kira*dk,kim,ad,metin,esyali:!!esya,evcilMi:!!evcil,gun:[0,0,1,1,2,2,3,4,5,6,7,8,9,11,12,14,15,17,19,21,24,26,28,33][i],
+const ILANLAR=HAM.map((r,i)=>{const [il,ilce,mah,tip,oda,m2,net,kat,katlar,yas,kira,aidat,dk,kim,ad,kapak,tk,ek,metin]=r,{x,esya,evcil,yeni,...ust}=ek,tekEv=['Villa','Müstakil ev','Yazlık','Bungalov','Köy evi','Dağ evi','Köşk','Çiftlik evi','Sıra ev','İkiz ev','Tripleks'].includes(tip);
+  return tamamla({id:i+1,il,ilce,mah,tip,oda,m2,net,kat,katlar,yas,kira,aidat,depo:kira*dk,kim,ad,metin,esyali:!!esya,evcilMi:!!evcil,gun:[0,0,1,1,2,2,3,4,5,6,7,8,9,11,12,14,15,17,19,21,24,26,28,33,0,1,2,3,4,5,6][i],
     hizmet:kim==='emlak'?Math.round(kira*1.2):0,katK:tekEv?'Müstakil':katlar===kat?'En üst kat':'Ara kat',asansor:tk==='luks'?'Var':'Yok',otopark:tk==='luks'?'Kapalı otopark':'Yok',...ust,...birles(T[tk],x,esya&&ESYA),
     foto:[kapak,...[0,1,2,3].map(j=>HAVUZ[(i*3+j)%8])].filter((f,j,s)=>s.indexOf(f)===j).map(f=>`foto/${f}.jpg`),temsili:true})});
 // eksik alanları doldurur; eski kayıtlar ve üyelerin ilanları da bundan geçer

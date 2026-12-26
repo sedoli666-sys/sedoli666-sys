@@ -27,3 +27,8 @@ Temsilidir, örnek ilanlardaki evler değildir.
 - yatak1.jpg: photo-1540518614846-7eded433c457
 - yatak2.jpg: photo-1522771739844-6a9f6d5f14af
 - banyo.jpg: photo-1584622650111-993a426fbf0a
+- siraev.jpg: photo-1567496898669-ee935f5f647a
+- dubleks.jpg: photo-1502005229762-cf1b2da7c5d6
+- tripleks.jpg: photo-1600607687920-4e2a09cf159d
+- salon5.jpg: photo-1505691938895-1758d7feb511
+- salon6.jpg: photo-1554995207-c18c203602cb
