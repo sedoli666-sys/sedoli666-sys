@@ -47,3 +47,4 @@ Gerçek EİDS, operatör, SMS, kart, sunucu ve harita bağlantısı. Hepsi canla
 - Ev / Oda / İş yeri seçimi yalnızca ana sayfadaki aramanın başında yapılır, ilan listesinde gösterilmez. İş yeri ilanları ana sayfada görünmez.
 - Kiralık oda ayrı bir tür ve filtredir. "Oda kimin için?" filtresi (yalnızca Kadın, Erkek), oda kira sözleşmesi ve "Odanı kiraya ver" akışı eklendi.
 - Kiracı yalnızca oturduğu evin odasını, ev sahibinin yazılı onayıyla (TBK m. 322) ilana koyar. Ev sahibinin EİDS doğrulamasıyla işleyen bu yol, yayına çıkmadan Ticaret Bakanlığı ve bir avukatla teyit edilmeli.
+- Üyelik ekranında yalnızca Google, Apple ve telefon var. "Mülk sahibi mi, emlakçı mı" sorusu ve doğrulama yalnızca "İlan ver" adımında sorulur. Kiracı seçeneği yalnızca "Odanı kiraya ver" akışında görünür.
