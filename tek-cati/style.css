@@ -13,7 +13,7 @@ h1,h2,h3,p{margin:0}h1,h2,h3,.logo,.btn,.tus,.fiyat,.durum,.dev,output strong,.m
 h2{font-size:24px;line-height:1.2;font-weight:600;letter-spacing:-.012em}h3{font-size:17px;line-height:1.35;font-weight:600;letter-spacing:-.01em}
 a{color:inherit}main{max-width:1240px;margin:auto;padding:20px 16px 56px;outline:0}
 footer{max-width:1240px;margin:auto;padding:0 16px 110px;color:var(--soft);font-size:14px}
-:focus-visible{outline:3px solid var(--vurgu);outline-offset:3px}
+:focus-visible{outline:3px solid var(--vurgu);outline-offset:3px}#app:focus{outline:none}
 .soft{color:var(--soft)}.kucuk{font-size:14px}.stack{display:grid;gap:14px}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.bas{justify-content:space-between}
 .head{display:grid;gap:8px;margin-bottom:22px;max-width:680px}
 

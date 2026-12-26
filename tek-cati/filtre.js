@@ -10,7 +10,7 @@ const OZ={
  isOz:['Cadde üzerinde','Vitrin','Köşe konum','Toplantı odası','Mutfak','Tuvalet','Klima','Yüksek tavan','Yük asansörü','Rampa','Tır girişi','Raf sistemi','Sanayi elektriği'],
  kime:['Öğrenci','Yaşlı','Engelli','Aile','Şirket çalışanı'],
  paylasim:['Kendine ait oda','Ortak oda','Özel banyo','Ortak banyo','Ortak mutfak','Ortak salon','Faturalar dahil'],
- evde:['Ev sahibi','Kadınlar','Erkekler','Karma','Aile'],
+ evde:['Kadın','Erkek'],
  cephe:['Kuzey','Güney','Doğu','Batı'],
  banyoOz:['Ebeveyn banyosu','Duşakabin','Küvet','Jakuzi','Hilton banyo','Alaturka tuvalet','Çamaşır makinesi','Çamaşır kurutma makinesi'],
  dekor:['Beyaz eşya','Çelik kapı','Giyinme odası','Gömme dolap','Çamaşır odası','Kiler','Duvar kâğıdı','Parke zemin','Laminat zemin','Seramik zemin','Mermer zemin','Spot aydınlatma','Panjur','Isıcam','Klima','Vestiyer','Teras'],
@@ -28,7 +28,7 @@ const KATLAR=[['1-5 kat',1,5],['6-10 kat',6,10],['11 kat ve üzeri',11,999]];
 const KAT=['Bodrum','Bahçe katı','Zemin','Yüksek giriş','Ara kat','En üst kat','Çatı katı','Teras katı','Müstakil'];
 const varYok=['Var','Yok'], o=(k,ad,sec,x={})=>({k,ad,sec,deger:l=>l[k],...x}), a=(k,ad,b)=>({k,ad,aralik:1,b,deger:l=>l[k]}), ve=(k,ad)=>o(k,ad,OZ[k],{ve:1});
 const FILTRE=[
- ['Temel',[o('tip','Konut tipi',TIPLER,{ac:1}),{...o('istip','İş yeri tipi',ISYERI,{ac:1}),deger:l=>l.tip},a('kira','Aylık kira','TL'),{...o('oda','Oda sayısı',[ODA_TIP,...ODA],{ac:1}),deger:l=>l.tip===ODA_TIP?ODA_TIP:l.oda},ve('paylasim','Kiralık odanın özellikleri'),o('evde','Evde kim yaşıyor',OZ.evde),o('esya','Eşya durumu',['Eşyalı','Eşyasız']),o('sure','Kiralama süresi',SURE),ve('kime','Kime uygun'),o('kimden','Kimden',['Sahibinden','Emlakçıdan','Kiracıdan'])]],
+ ['Temel',[o('tip','Konut tipi',TIPLER,{ac:1}),{...o('istip','İş yeri tipi',ISYERI,{ac:1}),deger:l=>l.tip},a('kira','Aylık kira','TL'),{...o('oda','Oda sayısı',[ODA_TIP,...ODA],{ac:1}),deger:l=>l.tip===ODA_TIP?ODA_TIP:l.oda},ve('paylasim','Kiralık odanın özellikleri'),o('evde','Oda kimin için?',OZ.evde),o('esya','Eşya durumu',['Eşyalı','Eşyasız']),o('sure','Kiralama süresi',SURE),ve('kime','Kime uygun'),o('kimden','Kimden',['Sahibinden','Emlakçıdan','Kiracıdan'])]],
  ['Bütçe',[{...a('tasinma','Taşınma maliyeti','TL'),deger:l=>maliyet(l)},a('aidat','Aylık aidat','TL'),o('depoK','Depozito',['Depozitosuz','1 kira','2 kira','3 kira'],{deger:l=>['Depozitosuz','1 kira','2 kira','3 kira'][Math.ceil(l.depo/l.kira)]})]],
  ['Ölçü ve bina',[a('m2','Brüt alan','m²'),a('net','Net alan','m²'),a('acik','Açık alan','m²'),a('arazi','Arazi','m²'),o('banyoS','Banyo sayısı',['1','2','3','4','5 ve üzeri'],{deger:l=>l.banyo>4?'5 ve üzeri':String(l.banyo)}),o('yasK','Bina yaşı',YAS.map(x=>x[0]),{deger:l=>kova(l.yas,YAS)}),o('katK','Bulunduğu kat',KAT),o('katlarK','Binadaki kat sayısı',KATLAR.map(x=>x[0]),{deger:l=>kova(l.katlar,KATLAR)}),o('isitma','Isıtma',ISITMA),o('enerji','Enerji sınıfı',[...'ABCDEFG'])]],
  ['Kullanım',[ve('isOz','İş yeri özellikleri'),o('balkon','Balkon',varYok),o('asansor','Asansör',varYok),o('otopark','Otopark',['Açık otopark','Kapalı otopark','Açık ve kapalı','Yok']),o('mutfak','Mutfak',['Açık (Amerikan)','Kapalı']),o('site','Site içinde',['Evet','Hayır']),o('kullanim','Kullanım durumu',['Boş','Kiracılı','Mülk sahibi oturuyor']),o('evcil','Evcil hayvan',['Kabul edilir','Kabul edilmez']),o('cephe','Cephe',OZ.cephe)]],
