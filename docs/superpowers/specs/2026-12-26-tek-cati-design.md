@@ -29,3 +29,10 @@ Gerçek EİDS, operatör, SMS, kart, sunucu ve harita bağlantısı. Hepsi canla
 
 ## Dosyalar (`tek-cati/`)
 `index.html` iskelet, `style.css` görünüm, `veri.js` örnek ilanlar ve çizimler, `sozlesmeler.js` şablonlar, `app.js` ekranlar.
+
+## Sürüm 2 (kullanıcı geri bildirimi)
+
+- Görünüm yenilendi: büyük fotoğraflar, koyu yeşil ve beyaz, Geist yazı tipi, daha ince dokunsal tuşlar.
+- Güncel kira artış oranı her sayfanın üstünde ve ana sayfada (hesaplayıcı, iki yıllık grafik, tablo). Tek kaynak `tek-cati/oran.js`; aylık zamanlanmış görev TÜİK açıklamasından sonra son satırı ekler. Gerçek uygulamada resmî kaynaktan sunucu çekmeli.
+- 16 konut tipi. Filtreler `tek-cati/filtre.js` içinde tek listede; arama, sayaçlar ve ilan formu aynı listeyi kullanır. Tapu ve zemin etüdü gibi satışa özgü filtreler dışarıda.
+- Fotoğraflar temsilî, Unsplash lisanslı (`tek-cati/foto/KAYNAK.md`).

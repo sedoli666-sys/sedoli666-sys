@@ -3,19 +3,22 @@
 <head>
 <meta charset="utf-8">
 <title>Tek Çatı kiralık konut</title>
-<meta name="claude:search" content="Tek Çatı, yalnızca kiralık konutlar için tıklanabilir bir uygulama prototipi. Ev aranır, taşınma maliyeti görülür, ilan verilir, üye panelinde kira takibi yapılır ve kira sözleşmesi örnekleri doldurulup indirilir. Kırık beyaz ve çam yeşili, basılınca çöken fiziksel tuşlar. Emlak ilan sitesi, kira takip uygulaması.">
+<meta name="claude:search" content="Tek Çatı, yalnızca kiralık konutlar için tıklanabilir bir uygulama prototipi. Güncel yasal kira artış oranı ve hesaplayıcısı, daireden villaya bütün konut tipleri, ayrıntılı filtreler, üye paneli, kira takibi ve doldurulabilir kira sözleşmesi örnekleri. Büyük ev fotoğrafları, koyu yeşil ve beyaz. Emlak ilan sitesi, kira hesaplama, kira takip uygulaması.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="serit-oran" id="serit-oran" href="#kira-orani"></a>
 <header class="ust">
   <a class="logo" href="#ara" aria-label="Tek Çatı ana sayfa"><svg viewBox="0 0 40 28" aria-hidden="true"><path d="M2 16 20 3l18 13" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 25h18" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>Tek Çatı</a>
   <nav id="nav" aria-label="Ana menü"></nav>
 </header>
 <main id="app" tabindex="-1"></main>
-<footer>Prototip. İlanlar, kişiler ve ödemeler örnektir; yazdıkların yalnızca bu tarayıcıda kalır.</footer>
+<footer>Prototip. İlanlar, fiyatlar, kişiler ve ödemeler örnektir, fotoğraflar temsilidir. Kira artış oranı gerçektir (TÜİK); yazdıkların yalnızca bu tarayıcıda kalır.</footer>
 <div id="bildirim" role="status" aria-live="polite"></div>
+<script src="oran.js"></script>
+<script src="filtre.js"></script>
 <script src="veri.js"></script>
 <script src="sozlesmeler.js"></script>
 <script src="app.js"></script>
