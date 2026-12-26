@@ -149,3 +149,8 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-weight:600;font-siz
 
 .onay{display:flex;gap:12px;align-items:center;min-height:48px;font-weight:600;cursor:pointer}.onay input{appearance:none;flex:none;width:28px;height:28px;margin:0;border-radius:8px;background:var(--well);box-shadow:inset 0 2px 4px var(--sh),inset 0 0 0 1px var(--soft);cursor:pointer}.onay input:checked{background:var(--ana) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m5 10.5 3.5 3.5L15 6.5' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain;box-shadow:none}
 .hesaplar .odam{background:var(--safran);color:#35103a;box-shadow:0 3px 0 #b97a00}.hesaplar .odam span{color:#4d2553}
+
+/* uygulamada imza */
+.imzalar{list-style:none;margin:0;padding:0;display:grid;gap:12px}.imzalar li{background:var(--plate);border-radius:16px;padding:18px;display:grid;gap:14px;box-shadow:0 0 0 1px var(--line),0 2px 0 var(--edge)}.imzalar li.var{box-shadow:inset 0 0 0 2px var(--turkuaz)}
+#ped{display:block;width:100%;height:auto;aspect-ratio:600/220;background:#fff linear-gradient(#a58fa9,#a58fa9) 50% 78%/86% 1px no-repeat;border-radius:12px;box-shadow:inset 0 0 0 2px var(--ana);touch-action:none;cursor:crosshair}
+.gonder{align-items:end;border-top:1px solid var(--line);padding-top:14px}.gonder .alan{flex:1 1 190px}

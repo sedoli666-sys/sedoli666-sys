@@ -50,3 +50,11 @@ Gerçek EİDS, operatör, SMS, kart, sunucu ve harita bağlantısı. Hepsi canla
 - Üyelik ekranında yalnızca Google, Apple ve telefon var. "Mülk sahibi mi, emlakçı mı" sorusu ve doğrulama yalnızca "İlan ver" adımında sorulur. Kiracı seçeneği yalnızca "Odanı kiraya ver" akışında görünür.
 - "Tapu kimin üzerine?" sorusu her ilanda sorulur. Yakını ilan veriyorsa kendi e-Devlet şifresiyle doğrulanır; malik ve hısımlık kontrolünü EİDS otomatik yapar (Ticaret Bakanlığı duyurusu, 17 Eylül 2024).
 - Oda ilanı hızlı akıştır (önceki "kiracı, ev sahibinin EİDS doğrulamasıyla" kararının yerine): giriş, "Kendi evimde / Kiracı olduğum evde", kiracıysa "yazılı izni var" beyanı (TBK m. 322). e-Devlet adımı yoktur ve ilanda "kendi beyanı" yazar. Oda ilanının EİDS kapsamına girip girmediği doğrulanamadı; yayından önce Ticaret Bakanlığı'na sorulmalı. Emlakçı oda ilanını da yetkiyle verir.
+
+## Uygulamada imza
+
+- Belge doldurulur, ilk imzayla kilitlenir. Her taraf imzasını atar, kendi telefonuna gelen SMS koduyla onaylar. Aynı numara iki tarafı imzalayamaz.
+- Belgenin altına imza kaydı eklenir: ad, tarih, saat, numaranın son dört hanesi, belge no.
+- Kefalet, alt kira izni, ihtar, fesih ve tahliye taahhüdü kâğıtta elle imzalanır.
+- SMS kaydı delildir, güvenli elektronik imza değildir. İnkâra karşı güçlü yol: e-Devlet onayı ya da e-imza/mobil imza.
+- Gerçek üründe gerekir: SMS sağlayıcı, sunucuda değişmez kayıt (belge özeti ve zaman damgası), KVKK metni, avukat onayı. Prototipte SMS gitmez.
