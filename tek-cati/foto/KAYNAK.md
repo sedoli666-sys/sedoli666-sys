@@ -32,3 +32,9 @@ Temsilidir, örnek ilanlardaki evler değildir.
 - tripleks.jpg: photo-1600607687920-4e2a09cf159d
 - salon5.jpg: photo-1505691938895-1758d7feb511
 - salon6.jpg: photo-1554995207-c18c203602cb
+- ofis1.jpg: photo-1497366811353-6870744d04b2
+- ofis2.jpg: photo-1524758631624-e2822e304c36
+- depo1.jpg: photo-1565610222536-ef125c59da2e
+- depo2.jpg: photo-1586528116311-ad8dd3c8310d
+- magaza1.jpg: photo-1528698827591-e19ccd7bc23d
+- magaza2.jpg: photo-1441986300917-64674bd600d8
