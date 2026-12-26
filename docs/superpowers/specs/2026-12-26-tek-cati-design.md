@@ -36,3 +36,4 @@ Gerçek EİDS, operatör, SMS, kart, sunucu ve harita bağlantısı. Hepsi canla
 - Güncel kira artış oranı her sayfanın üstünde ve ana sayfada (hesaplayıcı, iki yıllık grafik, tablo). Tek kaynak `tek-cati/oran.js`; aylık zamanlanmış görev TÜİK açıklamasından sonra son satırı ekler. Gerçek uygulamada resmî kaynaktan sunucu çekmeli.
 - 16 konut tipi. Filtreler `tek-cati/filtre.js` içinde tek listede; arama, sayaçlar ve ilan formu aynı listeyi kullanır. Tapu ve zemin etüdü gibi satışa özgü filtreler dışarıda.
 - Fotoğraflar temsilî, Unsplash lisanslı (`tek-cati/foto/KAYNAK.md`).
+- Üyelik: bireysel üye (ev arayan, kiracı) Google, Apple veya telefonla girer, ilan veremez. İlanı yalnızca mal sahibi, eşi ya da 1. ve 2. derece kan hısımı ile malikin e-Devlet'ten yetkilendirdiği yetki belgeli emlakçı verir (EİDS). Bu iki hesap telefon ve EİDS ile doğrulanır; bireysel hesap sonradan doğrulanıp yükseltilebilir. Ayrı "inşaat firması" türü yoktur, evi kendisininse mal sahibidir.
